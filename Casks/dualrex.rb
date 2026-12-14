@@ -18,15 +18,15 @@ cask "dualrex" do
 
   uninstall quit: "com.tjsousa.dualrex"
 
-  caveats <<~EOS
-    DualRex is in beta and not notarized by Apple yet. Open it once; macOS blocks it, so
-    click Done. Then in System Settings → Privacy & Security, scroll to Security and click
-    "Open Anyway". Allow DualRex under Accessibility. Updates may need Accessibility again.
-  EOS
-
   zap trash: [
     "~/Library/Caches/com.tjsousa.dualrex",
     "~/Library/Preferences/com.tjsousa.dualrex.plist",
     "~/Library/Saved Application State/com.tjsousa.dualrex.savedState",
   ]
+
+  caveats <<~EOS
+    DualRex is in beta and not notarized by Apple yet. Open it once; macOS blocks it, so
+    click Done. Then in System Settings → Privacy & Security, scroll to Security and click
+    "Open Anyway". Allow DualRex under Accessibility. Updates may need Accessibility again.
+  EOS
 end
