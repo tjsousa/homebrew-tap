@@ -1,6 +1,6 @@
 cask "dualrex" do
-  version "0.3.0"
-  sha256 "54c05098faee3279c7ca02285cf73c3c4189e64f4c460f6a6728202e7a1cfb16"
+  version "0.3.1"
+  sha256 "5e23113e59ca3446109b8e98b7d66a00ec52f38098ce2164bce04153cf509a4c"
 
   url "https://github.com/tjsousa/dualrex/releases/download/v#{version}/DualRex-#{version}.zip"
   name "DualRex"
